@@ -4,6 +4,8 @@ A landing page for Warshah, a concept for a car service in Bahrain that picks up
 
 The page walks through the problem, how the service works, garage quality and a preview of the app. The hero is an image-sequence animation.
 
+![Warshah landing page](docs/screenshots/home.png)
+
 ## Stack
 
 React 19, Vite 8 and Tailwind CSS 4.
