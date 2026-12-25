@@ -1,16 +1,24 @@
-# React + Vite
+# Warshah
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A landing page for Warshah, a concept for a car service in Bahrain that picks up your car, has it serviced at a garage and brings it back.
 
-Currently, two official plugins are available:
+The page walks through the problem, how the service works, garage quality and a preview of the app. The hero is an image-sequence animation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+React 19, Vite 8 and Tailwind CSS 4.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run it
 
-## Expanding the ESLint configuration
+```bash
+git clone https://github.com/mmahmood233/Warshah.git
+cd Warshah
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+`npm run build` makes the production build and `npm run lint` checks the code.
+
+Each section of the page is one file in `src/components/`.
+
+This is a front-end concept. There is no backend or booking system behind it.
